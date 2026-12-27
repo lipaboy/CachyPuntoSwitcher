@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Cachy Punto Switcher
+Comment=Convert selected text between English and Russian keyboard layouts
+Exec=punto-linux switch-selection
+Terminal=false
+NoDisplay=true
+X-KDE-GlobalAccel-CommandShortcut=true
