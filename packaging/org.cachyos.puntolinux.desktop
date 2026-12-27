@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Punto Linux: switch clipboard layout
+Comment=Convert copied text between English and Russian keyboard layouts
+Exec=punto-linux switch-clipboard
+Terminal=false
+NoDisplay=true
+X-KDE-GlobalAccel-CommandShortcut=true
+
